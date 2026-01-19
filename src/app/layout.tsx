@@ -18,7 +18,7 @@ const cormorantSC = Cormorant_SC({
 });
 
 export const metadata: Metadata = {
-  title: "Ayshan - Professional Photography Studio",
+  title: "Rosa - Professional Photography Studio",
   description: "Capturing life's beautiful moments with artistic vision. Professional photography services for weddings, portraits, events, and commercial projects.",
 };
 
